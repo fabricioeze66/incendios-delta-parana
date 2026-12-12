@@ -1,0 +1,7 @@
+datos/crudos/
+__pycache__/
+*.qgz~
+*.aux.xml
+*.gpkg-wal
+*.gpkg-shm
+*.qgz.bak
